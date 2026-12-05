@@ -1,0 +1,18 @@
+.appShell { min-height: 100vh; background: #f7f8fc; }
+.container { width: min(1120px, calc(100% - 48px)); margin: 0 auto; padding-bottom: 54px; }
+.welcome { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; padding: 37px 0 25px; }
+.eyebrow { margin: 0 0 9px; color: #7770dc; font-size: 10px; font-weight: 800; letter-spacing: 1.5px; }
+.welcome h1 { margin: 0; color: #282d44; font-size: clamp(24px, 3vw, 31px); letter-spacing: -1px; }
+.welcome h1 span { color: #858ba0; font-weight: 500; }
+.description { margin: 8px 0 0; color: #9297a9; font-size: 13px; }
+.dateBadge { padding: 10px 13px; border: 1px solid #e9eaf1; border-radius: 9px; color: #777d91; background: #fff; font-size: 11px; white-space: nowrap; }
+.mainGrid { display: grid; grid-template-columns: 320px minmax(0, 1fr); align-items: start; gap: 25px; margin-top: 25px; }
+.todos { display: flex; flex-direction: column; gap: 15px; min-width: 0; }
+.sectionHeading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.sectionHeading h2 { margin: 0 0 5px; color: #30354b; font-size: 18px; }
+.sectionHeading p { margin: 0; color: #969bad; font-size: 11px; }
+.taskCount { padding: 6px 9px; border-radius: 6px; color: #7770dc; background: #eeedff; font-size: 9px; font-weight: 800; letter-spacing: .5px; }
+.list { display: flex; flex-direction: column; gap: 11px; }
+.footerNote { margin: 5px 0 0; color: #a0a5b5; text-align: center; font-size: 11px; }
+@media (max-width: 820px) { .mainGrid { grid-template-columns: 1fr; } .mainGrid aside { order: 0; } .todos { order: 1; } }
+@media (max-width: 560px) { .container { width: calc(100% - 28px); } .welcome { align-items: flex-start; flex-direction: column; padding-top: 28px; } .dateBadge { font-size: 10px; } }
