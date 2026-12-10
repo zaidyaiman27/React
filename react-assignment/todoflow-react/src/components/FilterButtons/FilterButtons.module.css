@@ -1,0 +1,6 @@
+.filters { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.filters button { display: inline-flex; align-items: center; gap: 8px; padding: 9px 12px; border: 1px solid transparent; border-radius: 9px; color: #858ba0; background: transparent; font: inherit; font-size: 12px; cursor: pointer; transition: .18s; }
+.filters button span { display: grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 6px; color: #8d92a5; background: #f0f1f6; font-size: 10px; }
+.filters button:hover { color: #5146d4; background: #f4f3ff; }
+.filters .active { border-color: #e8e6ff; color: #554bd7; background: #f1f0ff; font-weight: 700; }
+.filters .active span { color: #fff; background: #6257e8; }

@@ -1,0 +1,12 @@
+.header {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid #e8eaf1;
+}
+.logo { display: inline-flex; align-items: center; gap: 10px; color: #20243a; text-decoration: none; font-size: 22px; font-weight: 800; letter-spacing: -0.7px; }
+.logoMark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 11px; color: white; background: #6257e8; }
+.subtitle { color: #858ba0; font-size: 13px; }
+@media (max-width: 480px) { .header { min-height: 66px; } .subtitle { font-size: 11px; } .logo { font-size: 19px; } }

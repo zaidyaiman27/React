@@ -1,0 +1,8 @@
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
+.stat { display: flex; align-items: center; gap: 14px; padding: 19px; border: 1px solid #e9eaf1; border-radius: 14px; background: #fff; }
+.icon { display: grid; place-items: center; flex: 0 0 40px; width: 40px; height: 40px; border-radius: 12px; color: #6257e8; background: #f0efff; font-size: 19px; }
+.stat p { margin: 0 0 4px; color: #858ba0; font-size: 11px; }
+.stat strong { display: block; color: #282d44; font-size: 22px; line-height: 1.2; }
+.stat small { display: block; margin-top: 4px; color: #a0a5b5; font-size: 10px; }
+@media (max-width: 620px) { .stats { gap: 9px; } .stat { align-items: flex-start; flex-direction: column; gap: 9px; padding: 13px; } .stat strong { font-size: 19px; } }
+@media (max-width: 380px) { .stats { grid-template-columns: 1fr; } .stat { flex-direction: row; align-items: center; } }

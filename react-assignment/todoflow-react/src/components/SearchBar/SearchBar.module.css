@@ -1,0 +1,5 @@
+.searchWrap { display: flex; align-items: center; gap: 11px; min-height: 48px; box-sizing: border-box; padding: 0 14px; border: 1px solid #e9eaf1; border-radius: 12px; background: #fff; color: #9ba0b1; }
+.searchWrap > span { font-size: 24px; line-height: 1; }
+.searchWrap input { flex: 1; min-width: 0; border: 0; outline: 0; color: #34394f; background: transparent; font: inherit; font-size: 13px; }
+.searchWrap input::placeholder { color: #a6aaba; }
+.searchWrap kbd { padding: 4px 7px; border: 1px solid #eceef3; border-radius: 5px; color: #9ba0b1; background: #fafbfc; font-size: 10px; }
