@@ -1,44 +1,73 @@
-# Pennywise — Expense Tracker
+Hisably — Expense Tracker
 
-A responsive expense tracker built with React, Vite, and CSS Modules. Track expenses by title, amount, category, date, and description. Search and filter transactions, edit or delete entries, and keep your data in browser Local Storage.
+Hisably is a responsive expense tracker built with React, Vite, and CSS Modules. It helps users manage their daily expenses by tracking titles, amounts, categories, dates, and descriptions.
 
-## Features
-- Expense summary: total spending, current-month spending, transaction count, and average expense.
-- Add and edit expenses with form validation.
-- Delete expenses with confirmation.
-- Search by title, description, or category.
-- Filter by expense category.
-- Automatically saves data in browser Local Storage.
-- Responsive desktop, tablet, and mobile layout.
-- Component-based architecture with CSS Modules.
+Users can easily add, edit, delete, search, and filter their expenses. All expense data is automatically saved in browser Local Storage.
 
-## Tech stack
-- React 19, Vite 6, CSS Modules, Browser Local Storage
+Features
+Expense summary including total spending, current-month spending, transaction count, and average expense.
+Add new expenses with form validation.
+Edit existing expenses.
+Delete expenses with confirmation.
+Search expenses by title, description, or category.
+Filter transactions by expense category.
+Automatic data saving using browser Local Storage.
+Responsive design for desktop, tablet, and mobile devices.
+Reusable React components with CSS Modules.
+Tech Stack
+React 19
+Vite 6
+JavaScript
+CSS Modules
+Browser Local Storage
+Requirements
+Node.js 18 or later
+npm
+Installation & Setup
+Clone the repository:
+bash
+git clone https://github.com/zaidyaiman27/React.git
 
-## Requirements
-- Node.js 18+ and npm
+Navigate to the project folder containing package.json:
+bash
+cd React
 
-## Run locally
-1. Open a terminal in this project folder.
-2. Run `npm install`.
-3. Run `npm run dev`.
-4. Open the local URL shown by Vite (usually `http://localhost:5173`).
+Install dependencies:
+bash
+npm install
 
-## Production build
-Run `npm run build`. The production files are generated in `dist/`.
+Start the development server:
+bash
+npm run dev
 
-## Deploy to Vercel
-1. Push this project folder to GitHub.
-2. Import the repository in Vercel.
-3. Set Root Directory to `react-assignment/todoflow-react` if you keep the original outer folders.
-4. Build command: `npm run build`; Output Directory: `dist`.
-5. Deploy.
+Open the local URL provided by Vite in your browser.
+Production Build
 
-## Data storage
-Expenses are saved in the browser under the Local Storage key `pennywise-expenses`. Data is local to each browser/device and is not synced to an account or cloud database.
+To create a production build, run:
 
-## Structure
-```text
+bash
+npm run build
+
+
+The production-ready files will be generated inside the dist/ folder.
+
+Deployment on Vercel
+Push the project to GitHub.
+Import the GitHub repository into Vercel.
+Select the directory containing package.json as the Root Directory.
+Set Build Command to npm run build.
+Set Output Directory to dist.
+Click Deploy.
+Data Storage
+
+Hisably stores expense information in browser Local Storage using the key:
+
+pennywise-expenses
+
+Data is stored locally on the user's browser and is not synchronized across devices or cloud accounts.
+
+Project Structure
+text
 src/
 ├── components/
 │   ├── Header/
@@ -46,8 +75,12 @@ src/
 │   ├── ExpenseCard/
 │   ├── SearchBar/
 │   └── Summary/
-├── pages/Home/
+├── pages/
+│   └── Home/
 ├── App.jsx
 ├── main.jsx
 └── index.css
-```
+
+Project Name
+
+Hisably — Expense Tracker
