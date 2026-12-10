@@ -28,7 +28,7 @@ Clone the repository:
 bash
 git clone https://github.com/zaidyaiman27/React.git
 
-Navigate to the project folder containing package.json:
+Navigate to the project folder:
 bash
 cd React
 
@@ -43,7 +43,7 @@ npm run dev
 Open the local URL provided by Vite in your browser.
 Production Build
 
-To create a production build, run:
+Run the following command:
 
 bash
 npm run build
@@ -54,7 +54,7 @@ The production-ready files will be generated inside the dist/ folder.
 Deployment on Vercel
 Push the project to GitHub.
 Import the GitHub repository into Vercel.
-Select the directory containing package.json as the Root Directory.
+Set Root Directory to . (repository root).
 Set Build Command to npm run build.
 Set Output Directory to dist.
 Click Deploy.
@@ -64,7 +64,7 @@ Hisably stores expense information in browser Local Storage using the key:
 
 pennywise-expenses
 
-Data is stored locally on the user's browser and is not synchronized across devices or cloud accounts.
+Data is stored locally in the user's browser and is not synchronized across devices or cloud accounts.
 
 Project Structure
 text
